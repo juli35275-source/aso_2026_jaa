@@ -6,7 +6,7 @@ GET /api/v1/user/profile?id=9921&token=xyz [IP: 192.168.10.102] [Agent: Firefox/
 "@
 #divir segun el salto de lineas
 $lineas = $logsWeb.split("`n")
-foreach ($linea in $lineas) {
+$reporte=foreach ($linea in $lineas) { 
     #dividimos toda la lista en lineas para que ea mas facil de operar y mas tarde las convertiremos en partes cada linea
     $linea = $linea.trim()
 

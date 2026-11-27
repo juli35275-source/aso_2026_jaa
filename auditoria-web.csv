@@ -1,4 +1,4 @@
-﻿"TimeStamp","Severity","User","EventID","Action"
-"01/11/2023 10:05:47","ERROR","guest_user","9921","Auth_Fail (Pass)"
-"01/11/2023 10:15:47","WARN","dev_team","8843","Upload_Limit_Exceeded"
-"01/11/2023 10:20:47","CRITICAL","administrator","1001","Service_Stop"
+﻿"Method","CleanPath","MaskedIP","ErrorCode","Agent"
+"POST","/api/v1/auth/login","192.168.10.***","0040","Agent:Mozilla/5.0"
+"DELETE","/api/v1/admin/drop_table","172.16.254.***","0500","Agent:ScriptBot/1.2"
+"GET","/api/v1/user/profile","192.168.10.***","0403","Agent:Firefox/109.0"
